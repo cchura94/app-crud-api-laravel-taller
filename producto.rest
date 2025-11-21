@@ -1,0 +1,31 @@
+GET http://127.0.0.1:8000/api/producto
+
+### Guardar
+
+POST http://127.0.0.1:8000/api/producto
+Content-Type: application/json
+Accept: application/json
+
+{
+    "nombre": "MONITOR",
+    "precio": "1200",
+    "imagen": "",
+    "descripcion": "PC Mecanico",
+    "categoria_id": 1
+}
+
+###
+GET http://127.0.0.1:8000/api/producto/1
+
+### modificar
+
+PUT http://127.0.0.1:8000/api/producto/1
+Content-Type: application/json
+
+{
+  "nombre": "TECLADO MODIFICADO",
+  "precio": "1200.00",
+  "imagen": null,
+  "descripcion": "Teclado Mecanico",
+  "categoria_id": 1
+}
